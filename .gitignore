@@ -1,0 +1,11 @@
+# Compiled binaries
+*.exe
+*.o
+*.obj
+*.out
+
+# Competitive Programming Helper Metadata
+.cph/
+
+# IDE Settings
+.vscode/
